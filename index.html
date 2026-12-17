@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products | Product Inventory System</title>
+  <meta name="description" content="Browse our products. Search by name or brand, and filter by category.">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+</head>
+<body class="bg-body-tertiary">
+
+  <nav class="navbar navbar-expand bg-body border-bottom">
+    <div class="container px-lg-4">
+      <span class="navbar-brand fw-semibold">Product Inventory System</span>
+      <a class="btn btn-primary btn-sm ms-auto" href="login.html">Admin login</a>
+    </div>
+  </nav>
+
+  <main class="container px-lg-4 py-4">
+    <h1 class="h3 mb-3">Our products</h1>
+
+    <div class="row g-2 mb-4">
+      <div class="col-md-6">
+        <label for="searchInput" class="visually-hidden">Search products</label>
+        <input type="search" id="searchInput" class="form-control" placeholder="Search by name or brand">
+      </div>
+      <div class="col-md-3">
+        <label for="categoryFilter" class="visually-hidden">Category</label>
+        <select id="categoryFilter" class="form-select">
+          <option value="">All categories</option>
+          <option>Electronics</option>
+          <option>Clothing</option>
+          <option>Accessories</option>
+          <option>Home Appliances</option>
+          <option>Beauty</option>
+          <option>Other</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="loading" class="text-center py-5">
+      <div class="spinner-border text-primary" role="status">
+        <span class="visually-hidden">Loading products...</span>
+      </div>
+    </div>
+
+    <div id="errorBox" class="alert alert-warning d-none" role="alert"></div>
+
+    <div id="productGrid" class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xl-4 g-4"></div>
+
+    <p id="emptyMsg" class="text-center text-secondary py-4 d-none">No products match your search.</p>
+
+    <footer class="text-center text-secondary small mt-5">Developed by YOUR NAME, YOUR PROGRAM AND UNIVERSITY</footer>
+  </main>
+
+  <script src="vendor/jquery/jquery.min.js"></script>
+  <script src="landing.js"></script>
+</body>
+</html>

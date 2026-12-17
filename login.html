@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in | Product Inventory System</title>
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+</head>
+<body class="bg-body-tertiary d-flex align-items-center min-vh-100 py-4">
+  <main class="container">
+  <div class="row justify-content-center">
+  <div class="col-12 col-md-8 col-lg-5">
+    <div class="card shadow-sm">
+      <div class="card-body p-4">
+        <h1 class="h4 mb-1">Log in</h1>
+        <p class="text-secondary small mb-4">Product Inventory System, admin access only.</p>
+
+        <div id="loginError" class="alert alert-danger d-none" role="alert"></div>
+
+        <form id="loginForm" novalidate>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" id="email" class="form-control" autocomplete="username" required>
+            <div class="invalid-feedback" id="err_email"></div>
+          </div>
+          <div class="mb-3">
+            <label for="password" class="form-label">Password</label>
+            <input type="password" id="password" class="form-control" autocomplete="current-password" required>
+            <div class="invalid-feedback" id="err_password"></div>
+          </div>
+          <button type="submit" id="loginBtn" class="btn btn-primary w-100">Log in</button>
+        </form>
+      </div>
+    </div>
+    <p class="text-center text-secondary small mt-3">Developed by YOUR NAME, YOUR PROGRAM AND UNIVERSITY</p>
+  </div>
+  </div>
+  </main>
+
+  <script src="vendor/jquery/jquery.min.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>
